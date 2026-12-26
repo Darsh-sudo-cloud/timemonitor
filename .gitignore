@@ -1,0 +1,4 @@
+node_modules/
+monitor.db
+monitor.db-wal
+monitor.db-shm
